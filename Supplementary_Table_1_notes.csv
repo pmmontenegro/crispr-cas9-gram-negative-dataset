@@ -1,0 +1,4 @@
+Supplementary Table 1 - reading notes
+""
+"data mining: one row per plasmid, grouped by study (# column). A study using three plasmids occupies three rows."
+"Study-level fields (edits, homology arms, donor, transformation, curing) repeat on every row of the study; plasmid-level fields (Cas9, gRNA and recombinase modules) are recorded only on the plasmid that carries them. The markers used in those columns are defined in the column headers."
